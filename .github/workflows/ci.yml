@@ -1,0 +1,5 @@
+name: CI
+on: [push]
+jobs:
+hello:
+- run: echo "Hello from GitHub Actions"
